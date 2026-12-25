@@ -1,7 +1,7 @@
 ---
 title: Building my dream dashboard in Zabbix
 date: 2026-12-19
-categories: monitoring, work
+categories: [monitoring, work]
 description: A journey to monitor resources
 status:
   - done
