@@ -16,7 +16,7 @@ timezone: America/New_York
 
 title: Hunor Dori # the main title
 
-tagline: Homelab and other stuff # it will display as the subtitle
+tagline: Engineering by day, experimenting by night. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Open source enthusiast & engineer bridging gaps through homelab adventures.
