@@ -1,0 +1,78 @@
+<!-- Replaces Chirpy's sidebar with a header across the top.
+     The ids are the ones Chirpy's scripts look for, so keep them. -->
+
+{% capture avatar_url %}{% include media-url.html src=site.avatar %}{% endcapture %}
+
+<header id="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }}, home">
+    <img src="{{ avatar_url | strip }}" width="36" height="36" alt="">
+    <span class="brand-text" aria-hidden="true"><b>hunor@xyz</b>:~$</span>
+  </a>
+
+  <nav id="site-nav" aria-label="Main">
+    <a href="{{ '/' | relative_url }}"{% if page.layout == 'home' %} aria-current="page"{% endif %}>~/home</a>
+    {% for tab in site.tabs %}
+      <a href="{{ tab.url | relative_url }}"{% if tab.url == page.url %} aria-current="page"{% endif %}>~/{{ tab.url | remove: '/' }}</a>
+    {% endfor %}
+  </nav>
+
+  <search id="search">
+    <i class="fas fa-search fa-fw" aria-hidden="true"></i>
+    <input
+      class="form-control"
+      id="search-input"
+      type="search"
+      aria-label="{{ site.data.locales[include.lang].search.hint | capitalize }}"
+      autocomplete="off"
+      placeholder="{{ site.data.locales[include.lang].search.hint | capitalize }}"
+    >
+  </search>
+
+  <div class="header-actions">
+    <button type="button" class="btn" id="search-cancel">{{ site.data.locales[include.lang].search.cancel }}</button>
+    <button type="button" class="btn" id="search-trigger" aria-label="{{ site.data.locales[include.lang].search.hint | capitalize }}">
+      <i class="fas fa-search fa-fw" aria-hidden="true"></i>
+    </button>
+
+    {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
+      {% assign modes = 'light:fa-regular fa-sun,dark:fa-regular fa-moon,system:fa-solid fa-display' | split: ',' %}
+      <div class="btn-group">
+        <button type="button" class="btn" id="mode-toggle" aria-label="Light or dark mode" data-bs-toggle="dropdown" aria-expanded="false">
+          {% for mode in modes %}
+            {% assign m = mode | split: ':' %}
+            <i class="{{ m[1] }} fa-fw" data-theme-mode="{{ m[0] }}" aria-hidden="true"></i>
+          {% endfor %}
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end">
+          {% for mode in modes %}
+            {% assign m = mode | split: ':' %}
+            {% assign label = m[0] %}
+            <li>
+              <button class="dropdown-item" type="button" data-theme-mode="{{ m[0] }}">
+                <i class="{{ m[1] }} fa-fw" aria-hidden="true"></i>
+                {{ site.data.locales[include.lang].theme[label] }}
+              </button>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endunless %}
+
+    <button type="button" class="btn" id="sidebar-trigger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <i class="fas fa-bars fa-fw" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Unused here, but Chirpy's scripts expect both to exist. -->
+  <div id="sidebar" hidden></div>
+  <div id="topbar-title" hidden></div>
+</header>
+
+<script>
+  /* Chirpy toggles the "sidebar-display" attribute; tell assistive tech about it. */
+  new MutationObserver(() => {
+    document
+      .getElementById('sidebar-trigger')
+      .setAttribute('aria-expanded', document.body.hasAttribute('sidebar-display'));
+  }).observe(document.body, { attributeFilter: ['sidebar-display'] });
+</script>

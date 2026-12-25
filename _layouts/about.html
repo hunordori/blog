@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+{% capture avatar_url %}{% include media-url.html src=site.avatar %}{% endcapture %}
+
+<article id="about">
+  {% comment %} The line break after "<img" is on purpose: it keeps Chirpy from wrapping the photo in a lightbox. {% endcomment %}
+  <img
+    src="{{ avatar_url | strip }}" width="320" height="320" alt="Portrait of {{ site.social.name }}">
+  <div class="about-text">
+    <h1><span aria-hidden="true"># </span>About me</h1>
+    <div class="content">{{ content }}</div>
+  </div>
+  <section class="about-contact">
+    <h2>Find me</h2>
+    {% include contact-links.html details=true %}
+  </section>
+</article>

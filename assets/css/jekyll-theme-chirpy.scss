@@ -1,14 +1,12 @@
 ---
 ---
+/* Fonts for the whole theme. Has to come before anything else is loaded. */
+@use 'abstracts/variables' with (
+  $font-family-base: (system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif),
+  $font-family-heading: ('JetBrains Mono', ui-monospace, Menlo, monospace)
+);
 @use 'main{%- if jekyll.environment == 'production' -%}.bundle{%- endif -%}';
-
-html[data-mode="dark"] {
-  --link-color: rgb(64, 163, 255);
-  --toc-highlight: rgb(64, 163, 255);
-  --sidebar-btn-color: rgb(64, 163, 255 / 95%);
-  /*--card-hover-bg: rgb(87, 242, 170);*/
-  --card-hover-bg: rgb(64, 163, 255);
-}
+@use 'terminal';
 
 a.popup:has(.img-wrap-responsive) {
   /* --- Override Chirpy's default centering --- */

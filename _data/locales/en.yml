@@ -1,0 +1,9 @@
+# Only the strings that differ from the Chirpy gem.
+search:
+  hint: search posts
+  no_results: No posts found.
+
+df:
+  post:
+    strftime: "%Y-%m-%d"
+    dayjs: "YYYY-MM-DD"

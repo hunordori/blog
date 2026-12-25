@@ -1,0 +1,8 @@
+# Only overrides the web font. The rest comes from the Chirpy gem.
+webfonts: /assets/fonts/jetbrains-mono.css
+
+resource_hints:
+  - url: https://cdn.jsdelivr.net
+    links:
+      - rel: preconnect
+      - rel: dns-prefetch
