@@ -8,7 +8,7 @@ tags:
   - MDM
 description: Managing 10 Vision Pro headsets with Mosyle
 image:
-  path: assets/img/posts/2025/12/VisionPro_Hunor.jpg
+  path: assets/img/posts/2025/12/VisionPro_Hunor.webp
   alt: Wearing 2 Vision Pro headsets while onboarding them
 status:
   - done
@@ -22,7 +22,7 @@ I volunteered to take this on. We use Mosyle Business to manage over 100 macOS a
 
 Starting in December [AbelCine will host Immersive Classes](https://www.abelcine.com/learn/calendar/blackmagic-ursa-cine-immersive-workshop) using Vision Pro headsets. The goal is to ensure that all devices are properly configured with the required software and consistent, uniform settings across every headset.
 
-![10 Vision Pros waiting to be onboarded](assets/img/posts/2025/12/VisionPros.jpg)
+![10 Vision Pros waiting to be onboarded](assets/img/posts/2025/12/VisionPros.webp)
 
 # Available options
 

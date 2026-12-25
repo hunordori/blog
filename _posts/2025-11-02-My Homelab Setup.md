@@ -5,7 +5,7 @@ categories: homelab hardware
 tags: homelab list     # TAG names should always be lowercase
 description: Hardware that I use in my homelab setup.
 image:
-  path: assets/img/posts/2025/11/2025-11-02-my_homelab/20250922__MG_2522_homelab.jpg
+  path: assets/img/posts/2025/11/2025-11-02-my_homelab/20250922__MG_2522_homelab.webp
   alt: My homelab setup
 ---
 
@@ -84,5 +84,5 @@ image:
 - Ansible
 - Uptime Kuma
 
-![My homelab setup](assets/img/posts/2025/11/2025-11-02-my_homelab/20250922__MG_2559_homelab.jpg)
+![My homelab setup](assets/img/posts/2025/11/2025-11-02-my_homelab/20250922__MG_2559_homelab.webp)
 _My homelab setup_

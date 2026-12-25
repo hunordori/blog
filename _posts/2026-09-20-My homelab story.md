@@ -10,7 +10,7 @@ tags:
   - personal
 
 image:
-  path: assets/img/posts/2026/8/homelab/homelab_story_cover.jpg
+  path: assets/img/posts/2026/8/homelab/homelab_story_cover.webp
   alt: From an 8 port switch to 15U rack in my living room
 ---
 Yes, there is a story behind it.
@@ -29,7 +29,7 @@ At the time, I was thinking, “I need a UniFi Dream Router. It has everything.�
 
 At first, I only had a Netgate firewall, an 8-port PoE switch, a UniFi Controller, and an AP. It was cool to play with VLANs and set up separate ones for guests and the main network—even though nobody came over during the pandemic. I experimented with OpenVPN and WireGuard, checked port statistics, and messed up my network several times so badly that a full reset was the only reasonable next step.
 
-![First network setup](assets/img/posts/2026/8/homelab/homelab_network.jpg)
+![First network setup](assets/img/posts/2026/8/homelab/homelab_network.webp)
 
 # 1L mini PC
 
@@ -37,7 +37,7 @@ I felt like the next upgrade should be some type of server—I mean, computer—
 
 After watching all the ServeTheHome videos about the TinyMiniMicro project, I picked up a Lenovo M900. Shortly after that, I bought a second one because, obviously, I had to practice Proxmox clustering. Fast-forward to today: I have probably purchased more than 15 by now.*
 
-![My first server, a Lenovo 1L Mini PC](assets/img/posts/2026/8/homelab/homelab_with1PC.jpg)
+![My first server, a Lenovo 1L Mini PC](assets/img/posts/2026/8/homelab/homelab_with1PC.webp)
 ![Clustering multiple servers](assets/img/posts/2026/8/homelab/homelab_with2MiniPCs.jpg)
 
 *Some of them went to family members as their main PCs. With an NVMe SSD and an included Windows license, these tiny PCs are still among the best-value options.
@@ -93,7 +93,7 @@ Before things got completely out of control, I had to slow down. Not only was th
 
 This gave me an opportunity to focus on software and quality-of-life improvements: optimizing fan curves, using Zabbix to monitor systems and alert me if something happens, or even just reducing costs.
 
-![Homelab cooling optimization](assets/img/posts/2026/8/homelab/DIY_cooling.jpg)
+![Homelab cooling optimization](assets/img/posts/2026/8/homelab/DIY_cooling.webp)
 
 For example, I had a 2 TB Synology C2 plan for $139 per year, which I replaced with my own solution.
 
@@ -137,6 +137,6 @@ On the other hand, my homelab is not my work. I should not spend days updating a
 
 What are my next steps? Automating updates and deployments, improving monitoring, and separating the “production” homelab from the experimental one.
 
-![Current version of my homelab](assets/img/posts/2025/11/2025-11-02-my_homelab/20250922__MG_2559_homelab.jpg)
+![Current version of my homelab](assets/img/posts/2025/11/2025-11-02-my_homelab/20250922__MG_2559_homelab.webp)
 
 Full specs [here]({% post_url 2025-11-02-My Homelab Setup %})
