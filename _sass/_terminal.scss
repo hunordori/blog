@@ -589,8 +589,8 @@ body:has(main > article[data-toc]) #main-wrapper > .container {
     color: var(--heading-color);
   }
 
-  #main-wrapper &:hover,
-  #main-wrapper &:focus-visible {
+  #main-wrapper #post-list &:hover,
+  #main-wrapper #post-list &:focus-visible {
     border-bottom-color: var(--accent);
     color: var(--text-muted-color) !important;
 
