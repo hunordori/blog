@@ -47,7 +47,6 @@ image:
 - 96 GB RAM
 - 56 GB Intel Nvme SSD (OS)
 - 2 TB Nvme SSD
--
 
 ### Proxmox
 

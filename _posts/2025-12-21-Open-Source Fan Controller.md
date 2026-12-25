@@ -17,7 +17,7 @@ When I started with a firewall, an 8 port switch and a NAS, I never imagined hav
 Since getting my rack, I obsessively looked for an adequate cooling solution that didn’t make too much noise. First I had 2x 120 mm Noctua fans (top and bottom). As my homelab grew, I needed more airflow. That led to a little DIY modification. We had to cut a hole on the (solid) back panel to accommodate a 200 mm Noctua fan. Since they were all PWM controllable, I always wanted something to adjust them based on the temperature. I was experimenting with NodeMCU boards and directly driving fans, but that wasn’t enough. 
 
 ![Rear fan on my homelab rack](assets/img/posts/2025/12/rear_fan_2.webp)
-_Rear Noctuafan on my homelab rack_
+_Rear Noctua fan on my homelab rack_
 
 For a long time I used Noctua NA-FC1 controller and just manually adjusted fan speed if, for example,  if I had a visitor or I wanted to watch a movie. Obviously it wasn't too sophisticated, but it worked. However sometimes I forgot to turn the fans back up, risking overheating. Also, I couldn’t see if a fan failed. There was a lot of room for improvement. I almost gave up, but after a year I found the open-source [fanpico](https://github.com/tjko/fanpico) project.
 

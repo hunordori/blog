@@ -589,11 +589,30 @@ body:has(main > article[data-toc]) #main-wrapper > .container {
     color: var(--heading-color);
   }
 
-  #main-wrapper &:hover {
+  #main-wrapper &:hover,
+  #main-wrapper &:focus-visible {
+    border-bottom-color: var(--accent);
     color: var(--text-muted-color) !important;
 
     strong {
       color: var(--accent);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: border-color 0.2s ease;
+
+    strong {
+      transition: color 0.2s ease;
+    }
+
+    .post-row-text {
+      transition: transform 0.2s ease;
+    }
+
+    &:hover .post-row-text,
+    &:focus-visible .post-row-text {
+      transform: translateX(0.375rem);
     }
   }
 
@@ -948,6 +967,36 @@ body:has(#about) #main-wrapper > .container {
 #archives a::before,
 #archives .year::after {
   box-shadow: none;
+}
+
+#archives a:hover::before,
+#archives a:focus-visible::before {
+  background-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #archives a {
+    transition:
+      color 0.2s ease,
+      padding-left 0.2s ease;
+
+    &::before {
+      transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+    }
+
+    /* Padding moves the title only; the dot stays on the line. */
+    &:hover,
+    &:focus-visible {
+      padding-left: 0.375rem;
+    }
+
+    &:hover::before,
+    &:focus-visible::before {
+      transform: scale(1.5);
+    }
+  }
 }
 
 #search-result-wrapper {
