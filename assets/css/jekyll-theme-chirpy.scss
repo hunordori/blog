@@ -27,3 +27,44 @@ a.popup:has(.img-wrap-responsive) {
     margin-bottom: 0.5rem;
   }
 }
+
+/* Photo grid. In a post, put the images on consecutive lines and add the class below them:
+
+     ![First photo](assets/img/posts/one.webp)
+     ![Second photo](assets/img/posts/two.webp)
+     {: .photo-grid }
+
+   Use {: .photo-grid .cols-2 } to always get two columns, e.g. for four photos.
+   An _italic_ line after the last image becomes a caption for the whole grid. */
+.content p.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0;
+
+  &.cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (max-width: 575px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  > a.popup {
+    display: block;
+    width: 100%;
+    margin: 0;
+    aspect-ratio: 4 / 3;
+  }
+
+  > a.popup img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  > em {
+    grid-column: 1 / -1;
+  }
+}
