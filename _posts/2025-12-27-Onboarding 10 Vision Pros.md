@@ -1,7 +1,7 @@
 ---
 title: Onboarding 10 Vision Pros
 date: 2025-12-27 12:00:00 +/-0000
-categories: Apple
+categories: [work, apple]
 tags:
   - Apple
   - VisionPro
